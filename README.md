@@ -253,58 +253,83 @@ Read the official rules of every platform you ship on before you add ads, reward
 
 ### Ads and mediation
 
+- [AdMob bidding overview](https://support.google.com/admob/answer/9234488) - How ad sources compete in a real-time auction, compared with waterfall mediation.
+- [AdMob mediation](https://developers.google.com/admob/android/mediation) - Official guide to setting up mediation in an Android app.
 - [AdMob rewarded ads](https://developers.google.com/admob/android/rewarded) - Official guide to rewarded ads on Android.
+- [AdMob Rewarded Ads Playbook](https://admob.google.com/home/resources/rewarded-ads-playbook/) - Google's guide to placing and designing rewarded ads.
 - [AdMob server-side verification](https://developers.google.com/admob/android/ssv) - Verify rewarded ad callbacks on your server before you grant the reward.
-- [AppLovin MAX vs ironSource vs AdMob](https://moonetix.com/academy/monetization/applovin-max-vs-ironsource-vs-admob) - Bidding, networks, SDKs and reporting compared.
-- [eCPM vs RPM](https://moonetix.com/academy/glossary/ecpm-vs-rpm) - Impression-based and page-based earnings per 1,000.
 - [Hybrid monetization for games](https://moonetix.com/academy/monetization/hybrid-monetization) - Mixing rewarded ads, offerwalls, interstitials and purchases by player segment.
+- [IAB Glossary of Terminology](https://www.iab.com/insights/glossary-of-terminology/) - IAB's definitions of digital advertising terms.
 - [In-app bidding vs waterfall](https://moonetix.com/academy/glossary/in-app-bidding-vs-waterfall) - How mediation picks the winning ad.
+- [Introduction to Open Bidding](https://support.google.com/admanager/answer/7128453) - How Google Ad Manager lets third-party exchanges compete for inventory in one real-time auction.
 - [Prebid overview](https://docs.prebid.org/overview/intro.html) - How header bidding works and what each Prebid product does.
 - [Rewarded video vs interstitial ads](https://moonetix.com/academy/monetization/rewarded-video-vs-interstitial-ads) - When to use each, and what the policies allow.
 - [Unity LevelPlay documentation](https://docs.unity.com/en-us/grow/levelplay/platform/fundamentals) - Concepts and setup for LevelPlay mediation.
-- [What are rewarded ads?](https://moonetix.com/academy/glossary/what-are-rewarded-ads) - Rewarded video, offerwalls and rewarded surveys compared.
-- [What is ad mediation?](https://moonetix.com/academy/glossary/what-is-ad-mediation) - Waterfalls and bidding in plain terms.
-- [What is fill rate?](https://moonetix.com/academy/glossary/what-is-fill-rate) - The formula, and how to set your own benchmark.
+- [What is ad mediation?](https://www.appsflyer.com/glossary/ad-mediation/) - AppsFlyer glossary entry on managing several ad networks through one platform.
+- [What is an ad waterfall?](https://unity.com/glossary/ad-waterfall) - Unity glossary entry on listing and ordering the ad networks that fill a slot.
+- [What is eCPM?](https://www.appsflyer.com/glossary/ecpm/) - AppsFlyer glossary entry on effective cost per mille and how to calculate it.
+- [What is fill rate?](https://unity.com/glossary/fill-rate) - Unity glossary entry on the share of ad requests that are filled.
+- [What is rewarded video?](https://unity.com/glossary/rewarded-video) - Unity glossary entry on the opt-in video format and how it works.
 
 ### Purchases, currencies and rewards
 
+- [App Store Small Business Program](https://developer.apple.com/app-store/small-business-program/) - Apple's program with a reduced commission rate for smaller developers.
+- [Apple In-App Purchase design guidelines](https://developer.apple.com/design/human-interface-guidelines/apple-in-app-purchase) - Human Interface Guidelines for presenting purchases and subscriptions.
 - [Auto-renewable subscriptions](https://developer.apple.com/app-store/subscriptions/) - Apple's guide to offering and managing subscriptions.
 - [Fight fraud and abuse in Google Play Billing](https://developer.android.com/google/play/billing/security) - Verify purchases on your server and handle refunds.
-- [Gift card APIs for rewards apps](https://moonetix.com/academy/monetization/gift-card-apis-rewards-apps) - Catalogs, pricing and safe ordering for reward payouts.
-- [How to price AI credits](https://moonetix.com/academy/monetization/how-to-price-ai-credits) - Credit value, margin, packs and free tiers from real cost per generation.
+- [Google Play subscriptions](https://developer.android.com/google/play/billing/subscriptions) - Base plans, offers and how subscriptions work in Google Play Billing.
+- [Handling refund notifications](https://developer.apple.com/documentation/storekit/handling-refund-notifications) - What to do when the App Store refunds an in-app purchase.
+- [How subscriptions work](https://docs.stripe.com/billing/subscriptions/overview) - Stripe's guide to the subscription lifecycle and its statuses.
 - [Offerwall vs rewarded video](https://moonetix.com/academy/monetization/offerwall-vs-rewarded-video) - How each pays and how they affect a game economy.
-- [Reward hold periods](https://moonetix.com/academy/monetization/reward-hold-periods) - Holding earnings before cash-out to absorb reversals.
-- [Unity IAP tutorial](https://moonetix.com/academy/integrations/unity-iap-tutorial) - Sell coins and a Remove Ads purchase, with server-side validation.
+- [State of Subscription Apps](https://www.revenuecat.com/state-of-subscription-apps/) - RevenueCat's yearly report on the subscription app market, based on data from apps on its platform.
+- [Subscription App Glossary](https://www.revenuecat.com/glossary/) - RevenueCat's definitions of subscription terms and metrics.
+- [Unity Economy](https://docs.unity.com/en-us/economy) - Unity's backend service for currencies, inventory items and purchases in a game.
+- [Value chains](https://lostgarden.com/2021/12/12/value-chains/) - Daniel Cook's method for mapping and balancing the sources and sinks of a game economy.
 - [Virtual currency exchange rate](https://moonetix.com/academy/monetization/virtual-currency-exchange-rate) - Rate per dollar, user split, rounding and bonuses, with worked setups.
 - [Virtual economy design](https://moonetix.com/academy/monetization/virtual-economy-design) - Sources, sinks and the metrics that catch inflation.
-- [What is a virtual currency?](https://moonetix.com/academy/glossary/what-is-a-virtual-currency) - Soft and hard currency, earned and bought.
+- [What is an in-app purchase?](https://unity.com/glossary/in-app-purchase) - Unity glossary entry on purchase types, with examples.
 
 ### Measurement
 
+- [Advertising ID](https://support.google.com/googleplay/android-developer/answer/6048248) - Play Console Help page on the Android advertising ID and the rules for using it.
+- [Apple ad attribution overview](https://developer.apple.com/app-store/ad-attribution/) - Apple's overview of measuring ad campaigns with AdAttributionKit.
 - [GAID and IDFA](https://moonetix.com/academy/glossary/gaid-and-idfa) - Mobile advertising IDs, ATT and the Android AD_ID permission.
-- [SKAdNetwork and ATT](https://moonetix.com/academy/glossary/skadnetwork-and-att) - What iOS attribution postbacks hold and what advertisers still see.
-- [What is an MMP?](https://moonetix.com/academy/glossary/what-is-an-mmp) - How a mobile measurement partner credits installs and events.
-- [What is attribution?](https://moonetix.com/academy/glossary/what-is-attribution) - Last click, view-through and attribution windows.
+- [Impression-level ad revenue](https://developers.google.com/admob/android/impression-level-ad-revenue) - AdMob guide to reading the revenue of each ad impression in your app.
+- [Measure ad revenue](https://firebase.google.com/docs/analytics/measure-ad-revenue) - Firebase guide to logging ad revenue in Google Analytics.
+- [What is an attribution window?](https://www.appsflyer.com/glossary/attribution-window/) - AppsFlyer glossary entry on the time span in which a click can be credited with a conversion.
+- [What is an MMP?](https://www.singular.net/glossary/mobile-measurement-partner-mmp/) - Singular glossary entry on mobile measurement partners.
+- [What is app retention rate?](https://unity.com/glossary/app-retention-rate) - Unity glossary entry on the share of users who come back after install.
+- [What is ARPDAU?](https://www.appsflyer.com/glossary/arpdau/) - AppsFlyer glossary entry on average revenue per daily active user.
+- [What is LTV?](https://www.appsflyer.com/glossary/ltv/) - AppsFlyer glossary entry on lifetime value and how to calculate it.
+- [What is mobile attribution?](https://www.appsflyer.com/glossary/mobile-attribution/) - AppsFlyer glossary entry on how installs and events are credited to a source.
+- [What is SKAdNetwork?](https://www.appsflyer.com/glossary/skadnetwork/) - AppsFlyer glossary entry on Apple's install attribution framework.
 
 ### Traffic quality
 
 - [Emulator and device farm detection](https://moonetix.com/academy/traffic-quality/emulator-device-farm-detection) - What Play Integrity and App Attest prove, and server-side farm signals.
+- [Establishing your app's integrity](https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity) - Apple's guide to App Attest, which confirms requests come from your genuine app.
+- [Firebase App Check documentation](https://firebase.google.com/docs/app-check) - Setup guides for App Check on each platform.
+- [Google Ad Traffic Quality](https://www.google.com/ads/adtrafficquality/) - Google's resource center on invalid activity and advertising fraud.
+- [Invalid traffic in AdMob](https://support.google.com/admob/answer/3342054) - AdMob Help page on what counts as invalid traffic.
+- [MRC standards and guidelines](https://mediaratingcouncil.org/standards-and-guidelines) - Media Rating Council documents, including the Invalid Traffic Detection and Filtration guidelines.
+- [OWASP Automated Threats to Web Applications](https://owasp.org/projects/automated-threats-to-web-applications) - Catalog of automated abuse of valid site functions, such as mass account creation.
 - [Play Integrity verdicts](https://developer.android.com/google/play/integrity/verdicts) - What each field of an integrity verdict means.
+- [reCAPTCHA v3](https://developers.google.com/recaptcha/docs/v3) - Score-based bot detection that does not interrupt the user.
 - [Turnstile server-side validation](https://developers.cloudflare.com/turnstile/get-started/server-side-validation/) - Validate a Turnstile token on your server.
-- [What is a residential proxy?](https://moonetix.com/academy/glossary/what-is-a-residential-proxy) - How it differs from VPN and data center traffic.
-- [What is device fingerprinting?](https://moonetix.com/academy/glossary/what-is-device-fingerprinting) - Signals, accuracy limits and privacy rules.
 - [What is invalid traffic?](https://moonetix.com/academy/glossary/what-is-invalid-traffic) - GIVT and SIVT under the MRC standard.
-- [What is IP reputation?](https://moonetix.com/academy/glossary/what-is-ip-reputation) - How sites detect VPNs and proxies, and how to treat flagged visitors fairly.
+- [What is mobile ad fraud?](https://www.appsflyer.com/glossary/mobile-ad-fraud/) - AppsFlyer glossary entry on common fraud types in app advertising.
 
 ### Platform rules
 
+- [AdMob behavioral policies](https://support.google.com/admob/answer/2753860) - Rules for AdMob publishers on invalid clicks and impressions and on ad refresh rates.
+- [AdMob policies for ad units that offer rewards](https://support.google.com/admob/answer/7313578) - What may be offered as a reward for an ad, and what must be disclosed first.
 - [Ads in Steam games](https://moonetix.com/academy/monetization/ads-in-steam-games) - Valve's rules on in-game and rewarded ads, with sources.
+- [Apple App Review](https://developer.apple.com/distribute/app-review/) - Apple's overview of the review process and how to prepare a submission.
 - [Incentivized installs and Google Play policy](https://moonetix.com/academy/strategy/incentivized-installs-google-play-policy) - What the rules allow and what gets apps removed.
-- [Monetize a browser extension](https://moonetix.com/academy/monetization/monetize-browser-extension) - Store rules on ads and affiliate links, and a server-side points balance.
-- [Monetize a Discord bot](https://moonetix.com/academy/monetization/monetize-discord-bot) - Premium Apps, external memberships and what Discord bans.
-- [Offerwall age rules](https://moonetix.com/academy/traffic-quality/offerwall-age-rules) - The 16+ requirement and age gate options.
 - [Offerwalls in iOS apps](https://moonetix.com/academy/monetization/offerwall-ios-app-rules) - What Apple guidelines 3.1.1, 3.2.2 and 5.1.2 mean for rewarded offers.
-- [Telegram Stars vs offerwall](https://moonetix.com/academy/monetization/telegram-stars-vs-offerwall) - How channels and bots earn with each, and when to use both.
+- [Understanding Google Play's Payments policy](https://support.google.com/googleplay/android-developer/answer/10281818) - Play Console Help article on when Google Play Billing is required.
+- [User Ratings, Reviews, and Installs policy](https://support.google.com/googleplay/android-developer/answer/9898684) - Google Play policy that prohibits manipulating ratings, reviews and install counts, including through incentives.
+- [YouTube fake engagement policy](https://support.google.com/youtube/answer/3399767) - Bans artificially increasing views, likes, comments or subscribers, and content that exists only to incentivize engagement.
 
 ## About Moonetix
 
