@@ -31,6 +31,7 @@ Ad networks with rewarded formats, and the mediation platforms that run an aucti
 - [AppLovin MAX](https://support.applovin.com/en/max/) - In-app mediation platform with in-app bidding across many ad networks.
 - [Appodeal](https://appodeal.com) - Mediation platform for mobile apps and games.
 - [Chartboost](https://loopme.ai/chartboost/) - Mobile game ad network with a mediation SDK, now part of LoopMe.
+- [CleanAds](https://cleanads.ai) - Ad network for Telegram Mini Apps, websites, Android and iOS apps, with rewarded, interstitial and banner formats.
 - [H5 Games Ads](https://developers.google.com/ad-placement) - Google's Ad Placement API for interstitial and rewarded ads in HTML5 web games.
 - [InMobi](https://www.inmobi.com/) - Mobile advertising platform with an ad network and exchange for app publishers.
 - [Liftoff Monetize](https://liftoff.ai/monetize/) - In-app ad network and exchange, formerly Vungle.
